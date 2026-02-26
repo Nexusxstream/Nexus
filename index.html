@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Movie Storyboard Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>🎬 AI Movie Storyboard Generator</h1>
+        <p>
+          Turn your movie idea into a scene-by-scene storyboard. Describe your concept,
+          choose a tone, and generate a visual plan instantly.
+        </p>
+      </header>
+
+      <section class="panel">
+        <form id="story-form">
+          <label for="concept">Movie concept</label>
+          <textarea
+            id="concept"
+            name="concept"
+            rows="4"
+            required
+            placeholder="Example: A retired astronaut returns to space to rescue her daughter stranded on a lunar station."
+          ></textarea>
+
+          <div class="grid">
+            <div>
+              <label for="genre">Genre</label>
+              <select id="genre" name="genre">
+                <option>Science Fiction</option>
+                <option>Action</option>
+                <option>Drama</option>
+                <option>Thriller</option>
+                <option>Fantasy</option>
+                <option>Comedy</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="tone">Tone</label>
+              <select id="tone" name="tone">
+                <option>Cinematic</option>
+                <option>Dark</option>
+                <option>Hopeful</option>
+                <option>Epic</option>
+                <option>Whimsical</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="shots">Number of scenes</label>
+              <select id="shots" name="shots" aria-label="Choose number of scenes"></select>
+            </div>
+          </div>
+
+          <button type="submit">Generate Storyboard</button>
+        </form>
+      </section>
+
+      <section id="result" class="panel hidden" aria-live="polite">
+        <h2>Storyboard</h2>
+        <div id="storyboard" class="storyboard"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
